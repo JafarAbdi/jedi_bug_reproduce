@@ -1,0 +1,14 @@
+[workspace]
+authors   = ["JafarAbdi <jafar.uruc@gmail.com>"]
+channels  = ["conda-forge"]
+name      = "orbbec_ws"
+platforms = ["linux-64"]
+version   = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.12,<3.13"
+
+[target.linux-64.pypi-dependencies]
+pyorbbecsdk = { url = "https://github.com/orbbec/pyorbbecsdk/releases/download/v2.0.13/pyorbbecsdk-2.0.13-cp312-cp312-linux_x86_64.whl" }

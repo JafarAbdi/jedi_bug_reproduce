@@ -1,0 +1,12 @@
+[project]
+name = "orbbec-ws"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyorbbecsdk",
+]
+
+[tool.uv.sources]
+pyorbbecsdk = { url = "https://github.com/orbbec/pyorbbecsdk/releases/download/v2.0.13/pyorbbecsdk-2.0.13-cp312-cp312-linux_x86_64.whl" }

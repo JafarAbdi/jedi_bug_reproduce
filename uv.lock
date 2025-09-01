@@ -1,0 +1,22 @@
+version = 1
+revision = 3
+requires-python = ">=3.11"
+
+[[package]]
+name = "orbbec-ws"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "pyorbbecsdk" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyorbbecsdk", url = "https://github.com/orbbec/pyorbbecsdk/releases/download/v2.0.13/pyorbbecsdk-2.0.13-cp312-cp312-linux_x86_64.whl" }]
+
+[[package]]
+name = "pyorbbecsdk"
+version = "2.0.13"
+source = { url = "https://github.com/orbbec/pyorbbecsdk/releases/download/v2.0.13/pyorbbecsdk-2.0.13-cp312-cp312-linux_x86_64.whl" }
+wheels = [
+    { url = "https://github.com/orbbec/pyorbbecsdk/releases/download/v2.0.13/pyorbbecsdk-2.0.13-cp312-cp312-linux_x86_64.whl", hash = "sha256:db582c4f876c996339e8b92bb238e2bc6af1bf83a474b047052da4b9958fda76" },
+]
